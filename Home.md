@@ -1,4 +1,8 @@
-Bitte wählen Sie die gewünschte Sprache:
+[<img src="https://raw.githubusercontent.com/wiki/fatchip/OXID-Klarna-6/img/Klarna_Logo.png">]()
 
-Deutsch
-English
+##UNDER CONSTRUCTION
+
+Bitte wählen Sie die gewünschte Sprache/Please select the desired language: 
+
+- Deutsch
+- English
