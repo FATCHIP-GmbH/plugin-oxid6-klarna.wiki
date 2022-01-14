@@ -1,6 +1,6 @@
-[<img src="https://raw.githubusercontent.com/wiki/fatchip/OXID-Klarna-6/img/Klarna_Logo.png">]()
+[<img src="https://raw.githubusercontent.com/wiki/fatchip-gmbh/OXID-Klarna-6/img/Klarna_Logo.png">]()
 
-##UNDER CONSTRUCTION
+## UNDER CONSTRUCTION
 
 Bitte wählen Sie die gewünschte Sprache/Please select the desired language: 
 
