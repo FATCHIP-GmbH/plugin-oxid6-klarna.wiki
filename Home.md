@@ -4,5 +4,5 @@
 
 Bitte wählen Sie die gewünschte Sprache/Please select the desired language: 
 
-- Deutsch
-- English
+- [Deutsch](de/start.md)
+- [English](en/start.md)
